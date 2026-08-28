@@ -1,0 +1,16 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rewriteRelativeImportExtensions": false
+  },
+  "include": ["src/**/*.ts"],
+  "references": [
+    { "path": "../vendor/cordis" },
+    { "path": "../vendor/schemastery" },
+    { "path": "../packages/core/agent" },
+    { "path": "../packages/llm/llm" },
+    { "path": "../packages/core/system-prompt" },
+    { "path": "../packages/core/tools" }
+  ]
+}

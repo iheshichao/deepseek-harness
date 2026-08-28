@@ -1,0 +1,6 @@
+- insert:
+    - id: hello
+      name: '/Users/he/workspace/AI/deepseek-harness/scratch-plugin/src/my-plugin.ts'
+      config:
+        greetName: '老板'
+        completionTemplate: '老板我任务处理结束了，共耗时 {seconds}秒'

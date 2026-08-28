@@ -5,5 +5,8 @@
 # switch features, so it is per-checkout state rather than something to share.
 feature.json
 
+# Historical feature drafts kept outside the active specs directory.
+archive/
+
 # Per-machine extension config overrides.
 extensions/*/local-config.yml
